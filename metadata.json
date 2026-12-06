@@ -1,0 +1,8 @@
+{
+  "name": "SeduhHPP",
+  "description": "Kalkulator HPP, simulasi harga jual, dan rekomendasi strategi promo AI untuk bisnis minuman kopi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
